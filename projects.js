@@ -39,43 +39,6 @@ window.portfolioProjects = {
       ]
     ]
   },
-  "ticktick": {
-    "title": "TickTick Extension",
-    "date": "Jan 2026 — Present",
-    "type": "AI productivity · Chrome extension",
-    "image": "assets/ticktick-cover.jpg",
-    "summary": "Turn saved web content into structured summaries, interactive quizzes, and actionable tasks. A publicly launched Chrome extension backed by an integrated Node.js system.",
-    "highlights": [
-      "Publicly launched with 643 installs and a 4.73/5 average Chrome Web Store rating, as recorded in my CV.",
-      "Built RESTful APIs with Node.js, Express.js, MongoDB, and Mongoose for users, articles, settings, and automated workflows.",
-      "Integrated Groq API and LLaMA models for intelligent summaries, semantic tags, and interactive quizzes.",
-      "Connected the TickTick API through OAuth 2.0 to create and organize tasks from saved content.",
-      "Built Telegram Bot integrations, weekly digests, email notifications, and scheduled learning reminders.",
-      "Established GitHub Actions CI/CD, automated testing, and protected pull requests; deployed the backend to Azure VM."
-    ],
-    "tech": [
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Groq / LLaMA",
-      "OAuth 2.0",
-      "Telegram Bot",
-      "Azure VM",
-      "GitHub Actions"
-    ],
-    "links": [
-      [
-        "GitHub",
-        "https://github.com/Ahmed-Sheref/TickTick_Extension",
-        "fab fa-github"
-      ],
-      [
-        "Chrome Store",
-        "https://chromewebstore.google.com/detail/akdjbmlbghlajjfjoijoagmilnllfmoe?utm_source=item-share-cb",
-        "fas fa-store"
-      ]
-    ]
-  },
   "insurance": {
     "title": "Car Insurance System",
     "date": "Jan 2026",
@@ -128,6 +91,52 @@ window.portfolioProjects = {
         "GitHub",
         "https://github.com/Ahmed-Sheref/Restaurant-App",
         "fab fa-github"
+      ]
+    ]
+  },
+  "knozo": {
+    "title": "Knozo — AI Knowledge Platform",
+    "date": "Oct — Dec 2026",
+    "type": "Chrome extension + web platform",
+    "image": "assets/knozo-dashboard.png",
+    "summary": "An AI-powered personal knowledge library that connects browser capture, intelligent search, and answers grounded in saved content. Evolved from my TickTick Extension project.",
+    "highlights": [
+      "Reached 1,000+ installs and 110+ users, as recorded in my December 2026 CV.",
+      "Built a Chrome extension and web dashboard to capture articles, text selections, notes, and images, with Cloudflare R2-backed image storage.",
+      "Designed RESTful APIs with Node.js, Express.js, MongoDB, and Mongoose for user accounts, content, settings, and application workflows.",
+      "Integrated Groq-hosted LLMs for summaries and tag suggestions; built Ask AI with retrieved context and relevant source links.",
+      "Combined keyword and semantic retrieval using MongoDB Atlas Vector Search, Voyage 4 embeddings, and Reciprocal Rank Fusion (RRF).",
+      "Implemented Google OAuth 2.0 with PKCE and JWT authentication, plus optional Notion and TickTick sync with status tracking and safe retries.",
+      "Implemented Polar checkout, signed webhook verification, and monthly/yearly subscription state management.",
+      "Established GitHub Actions checks and deployed to Azure VM behind Nginx with systemd process management."
+    ],
+    "tech": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Atlas Vector Search",
+      "RAG",
+      "Groq",
+      "OAuth 2.0 / PKCE",
+      "Cloudflare R2",
+      "Polar",
+      "Azure VM"
+    ],
+    "links": [
+      [
+        "Website",
+        "https://knozo.tech",
+        ""
+      ],
+      [
+        "GitHub",
+        "https://github.com/Ahmed-Sheref/TickTick_Extension",
+        ""
+      ],
+      [
+        "Chrome Web Store",
+        "https://chromewebstore.google.com/detail/akdjbmlbghlajjfjoijoagmilnllfmoe",
+        ""
       ]
     ]
   }
